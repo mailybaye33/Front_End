@@ -418,7 +418,7 @@ export default function Login() {
             fontSize: "12px",
             color: "#94a3b8"
           }}>
-            © 2024 Gestion RH. Tous droits réservés.
+            © 2024 Gestion RH.
           </p>
         </div>
       </div>
